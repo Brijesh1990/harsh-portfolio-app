@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Harsh Chauhan - Frontend Developer with 1 year of experience. Modern and responsive web design.">
+    <title>Harsh Chauhan | Frontend Developer</title>
+
+    <!-- Tailwind CSS (CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#1d4ed8',
+                        accent: '#8b5cf6',
+                        dark: '#0f172a',
+                        light: '#f8fafc'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- FontAwesome/Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body
+    class="bg-light text-slate-800 dark:bg-dark dark:text-slate-200 transition-colors duration-300 font-sans antialiased selection:bg-primary/30">
+
+    <!-- Preloader -->
+    <div id="preloader"
+        class="fixed inset-0 z-[100] flex items-center justify-center bg-white dark:bg-dark transition-opacity duration-500">
+        <div class="w-16 h-16 border-4 border-primary border-t-transparent rounded-full animate-spin"></div>
+    </div>
+
+    <!-- Header Placeholder -->
+    <div id="header-placeholder"></div>
+
+    <!-- MAIN CONTENT -->
+    <main class="min-h-screen">
+        <!-- HERO SECTION -->
+        <section id="hero"
+            class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden flex items-center justify-center min-h-screen">
+            <!-- Decorative Background -->
+            <div
+                class="absolute inset-0 bg-gradient-to-br from-blue-50 to-indigo-50 dark:from-slate-900 dark:to-slate-800 -z-10">
+            </div>
+            <div
+                class="absolute top-20 left-10 w-72 h-72 bg-purple-300 dark:bg-purple-900/30 rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-blob">
+            </div>
+            <div
+                class="absolute top-40 right-10 w-72 h-72 bg-blue-300 dark:bg-blue-900/30 rounded-full mix-blend-multiply filter blur-3xl opacity-50 animate-blob animation-delay-2000">
+            </div>
+
+            <div class="container mx-auto px-6 text-center transform translate-y-8 opacity-0 reveal-on-load">
+                <span
+                    class="inline-block py-1 px-3 rounded-full bg-primary/10 text-primary text-sm font-semibold tracking-wider uppercase mb-6 shadow-sm border border-primary/20 backdrop-blur-sm">Welcome
+                    to my world</span>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 text-slate-800 dark:text-white drop-shadow-md">
+                    Hi, I'm <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">Harsh
+                        Chauhan</span>
+                </h1>
+
+                <!-- Typing Effect -->
+                <div class="text-2xl md:text-3xl font-medium text-slate-600 dark:text-slate-300 mb-8 h-10">
+                    <span id="typing-text" class="text-primary font-semibold"></span><span
+                        class="animate-pulse">|</span>
+                </div>
+
+                <p class="max-w-2xl mx-auto text-lg text-slate-600 dark:text-slate-400 mb-10 leading-relaxed">
+                    I'm a passionate Frontend Developer with 1 year of experience creating beautiful, responsive, and
+                    user-friendly web interfaces using modern web technologies.
+                </p>
+
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <a href="#"
+                        class="px-8 py-3.5 bg-primary hover:bg-secondary text-white font-medium rounded-full shadow-lg shadow-primary/30 transform hover:-translate-y-1 transition-all duration-300 flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-download"></i> Download Resume
+                    </a>
+                    <a href="contact.html"
+                        class="px-8 py-3.5 bg-white dark:bg-slate-800 hover:bg-slate-50 dark:hover:bg-slate-700 text-slate-800 dark:text-white font-medium rounded-full border border-slate-200 dark:border-slate-700 shadow-sm transform hover:-translate-y-1 transition-all duration-300">
+                        Contact Me
+                    </a>
+                </div>
+
+                <!-- Scroll down indicator -->
+                <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+                    <a href="about.html" class="text-slate-400 hover:text-primary transition-colors">
+                        <i class="fa-solid fa-chevron-down text-2xl"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Placeholder -->
+    <div id="footer-placeholder"></div>
+
+    <!-- ===== FLOATING WHATSAPP + CALL BUTTONS ===== -->
+    <div id="floating-contact-btns" aria-label="Quick contact shortcuts">
+
+        <!-- WhatsApp Button -->
+        <a href="https://wa.me/919998003879" target="_blank" rel="noopener noreferrer" class="float-btn float-btn-wa"
+            title="Chat on WhatsApp">
+            <span class="float-btn-icon">
+                <i class="fa-brands fa-whatsapp"></i>
+            </span>
+            <span>WhatsApp Us</span>
+        </a>
+
+        <!-- Call Button -->
+        <a href="tel:+919998003879" class="float-btn float-btn-call" title="Call us: +91 99980 03879">
+            <span class="float-btn-icon">
+                <i class="fa-solid fa-phone"></i>
+            </span>
+            <span>Call: 9998003879</span>
+        </a>
+
+    </div>
+    <!-- ============================================= -->
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
